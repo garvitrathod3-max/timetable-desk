@@ -1,0 +1,17 @@
+# Working on Timetable Desk
+
+Read ASSESSMENT.txt and the current phase in PLAN.md before making changes. Phases 1 and 2 are complete. Start Phase 3 only on user instruction. Keep future work in the plan until requested.
+
+- Use Python 3.10+ in the project .venv, Streamlit, standard-library SQLite, Git and GitHub. On Windows run Python via .\.venv\Scripts\python.exe. Record tested dependencies in requirements.txt when implementation starts.
+- Develop primarily through prompting with ChatGPT, GitHub Copilot, Claude Code, Gemini or VS Code Chat. Append every development prompt verbatim to PROMPTS.md in order, including revisions and debugging. Keep secrets out of prompts.
+- Review, run and test generated code. Use short named functions, explicit control flow, descriptive variables, simple types and docstrings for tool parameters and results. Be ready to explain every submitted line, prompt, schema choice and test during the viva.
+- Follow ARCHITECTURE.md. Keep Streamlit rendering, selection, validation, tools and storage separate. Only Python dispatches approved functions. Never run generated code or SQL. Bind query values and enforce constraints on writes.
+- Use the instructor endpoint when available. Read credentials from environment variables. Keep labelled rule-based mock mode usable offline. Both paths use the same validation, real SQLite results and history.
+- Use fictional data only. Keep scripts/seed.py deterministic and safe to rerun. Never overwrite user additions during seeding.
+- Follow DESIGN_SYSTEM.md and UI_DESIGN.md. Use Timetable Desk / Course Timetable Assistant, warm #F2F1ED paper, #1A1A1A ink, #263C32 forest, editorial serif headings, precise mono labels, 8px spacing and thin rules. Use a folded calendar on Overview. Keep motion restrained and optional. No decorative emoji, gradients or generic card grids.
+- Keep the five routes in order — Overview, Assistant, Timetable, Add Class, History. Use native accessible Streamlit controls, local assets, scoped CSS and plain feedback. Never embed untrusted text as HTML. Display Mock Mode or Model Connected according to verified state. Handle reruns without repeated writes or requests.
+- Use DATABASE_DESIGN.md for timetable.db and its three tables. Seed 15 fictional sessions across five courses and all weekdays. Keep Friday free of CS101 in the fixture. Check duplicate and overlapping sessions in one transaction.
+- Follow TOOL_DESIGN.md exactly. Allow only get_timetable, list_courses, get_next_class and get_classes_by_day. Validate input before dispatch. No eval(), exec() or generated SQL. Use Asia/Kolkata with weekly rollover. Derive answers and counts from SQLite. Save question, timestamp, mode, tool, arguments, result and status once per submission.
+- Follow TEST_PLAN.md. Preserve the distinction between planned evidence and verified results. Include the silent ten-minute MP4 and separate timestamped narration at delivery. Phase 2 design supersedes the original design directions in the historical prompt log.
+- Run the test suite and exercise changed flows in Streamlit. Update REQUIREMENTS.md only against observed evidence. Keep screenshots, report and demo consistent with the tested revision.
+- Review the Git diff and staged files. Exclude .env, keys, passwords, local environments, caches and generated databases. Check screenshots and recordings for secrets. Publish only when the submission phase is authorized.
